@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taller de Listas - Restaurante</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>RESTAURANTE EL MEJOR SABOR</h1>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Nuevo pedido</h2>
+
+      <div class="form-grid">
+        <div>
+          <label for="customerName">Nombre del cliente</label>
+          <input type="text" id="customerName" placeholder="Ej: David Cabrera" />
+        </div>
+
+        <div>
+          <label for="tableNumber">Mesa</label>
+          <input type="number" id="tableNumber" placeholder="Ej: 5" min="1" />
+        </div>
+      </div>
+
+      <h3>Menú</h3>
+      <div id="menuList" class="menu-list"></div>
+
+      <h3>Carrito</h3>
+      <div id="cartList" class="cart-list"></div>
+
+      <div class="total-box">
+        <strong>Total:</strong> <span id="cartTotal">$0</span>
+      </div>
+
+      <button id="createOrderBtn" class="primary-btn">Crear pedido</button>
+    </section>
+
+    <section class="panel">
+      <h2>Pedidos activos</h2>
+      <div id="activeOrders" class="orders-container"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Historial de pedidos</h2>
+      <div id="historyOrders" class="orders-container"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Bitácora del proceso</h2>
+      <ul id="eventLog" class="log-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
